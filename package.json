@@ -1,0 +1,53 @@
+{
+  "name": "aurevouch-fiscal-validators",
+  "version": "1.9.3",
+  "description": "Zero-dependency EU VAT, German Leitweg-ID (ISO 7064), Belgian 0208 KBO Peppol, ZATCA Phase 2 TLV QR, UAE/KSA TRN, IBAN, and EU Art. 6 territory validators.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "bin": {
+    "aurevouch-validate": "./bin/cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "eu-vat",
+    "vies",
+    "en16931",
+    "leitweg-id",
+    "peppol",
+    "zatca",
+    "tlv",
+    "uae-trn",
+    "iban",
+    "xrechnung",
+    "factur-x"
+  ],
+  "author": "Aurevouch",
+  "homepage": "https://aurevouch.com/open-source/fiscal-validators",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aurevouch/aurevouch-fiscal-validators"
+  },
+  "bugs": {
+    "url": "https://github.com/aurevouch/aurevouch-fiscal-validators/issues"
+  },
+  "license": "MIT"
+}
